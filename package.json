@@ -50,5 +50,8 @@
 	},
 	"keywords": [
 		"svelte"
-	]
+	],
+	"dependencies": {
+		"canvas": "^3.1.2"
+	}
 }
